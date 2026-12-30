@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fußgänger-Signal</string>
+    <string name="subtitle_app">Nacht-Sichtbarkeitsblitz</string>
+    <string name="status_off">AUS</string>
+    <string name="status_on">AKTIV</string>
+    <string name="btn_turn_on">START</string>
+    <string name="btn_turn_off">STOPP</string>
+    <string name="btn_black_screen">Schwarzer Bildschirm</string>
+    <string name="btn_widget_short">Widget</string>
+
+    <string name="tab_control">Steuerung</string>
+    <string name="tab_settings">Optionen</string>
+
+    <string name="section_frequency">Blinkfrequenz</string>
+    <string name="mode_steady">Dauer</string>
+    <string name="mode_slow">2 Hz</string>
+    <string name="mode_medium">5 Hz</string>
+    <string name="mode_fast">10 Hz</string>
+    <string name="mode_double">Doppel</string>
+    <string name="mode_sos">SOS</string>
+    <string name="desc_sos">Morse-Notsignal (··· --- ···)</string>
+    <string name="desc_double">Doppelblitz-Signal (Fahrrad / Luftfahrt)</string>
+    <string name="desc_steady">Dauerlicht ohne Blinken</string>
+    <string name="desc_slow">Langsames Blinken (Fußgänger-Signal)</string>
+    <string name="desc_medium">Mittleres Blinken (bessere Sichtbarkeit)</string>
+    <string name="desc_fast">Schnelles Blinken (starkes Warnsignal)</string>
+
+    <string name="section_power">Blitzleistung</string>
+    <string name="power_hardware_max" formatted="false">Fest 100 % (dieses Gerät erlaubt Apps kein Dimmen der LED)</string>
+    <string name="strength_levels_supported">Unterstützte Hardware-LED-Stufen: 1 bis %1$d</string>
+    <string name="strength_fixed_old_android">Fest 100 %% (Android %1$s: LED-Helligkeit erst ab Android 13+)</string>
+    <string name="strength_fixed_single_level">Fest 100 %% (Android %1$s: dieses Modell bietet Apps nur eine LED-Stufe)</string>
+    <string name="section_duty">Blitzdauer (Blinkintensität)</string>
+    <string name="duty_hint" formatted="false">Kurz (10 %) = kurzer Blitz • Lang (90 %) = intensiverer Impuls</string>
+
+    <string name="section_timer">Auto-Stopp-Timer</string>
+    <string name="timer_off">Aus</string>
+    <string name="timer_5m">5 Min</string>
+    <string name="timer_10m">10 Min</string>
+    <string name="timer_15m">15 Min</string>
+    <string name="timer_30m">30 Min</string>
+    <string name="timer_60m">60 Min</string>
+    <string name="timer_idle_hint">Schaltet den Blitz nach der gewählten Zeit automatisch aus</string>
+    <string name="timer_running_hint">Automatischer Stopp in %1$s</string>
+    <string name="info_timer_finished">Timer abgelaufen: Blitz automatisch gestoppt.</string>
+
+    <string name="section_quick_access">Schnellzugriff</string>
+    <string name="quick_tile_title">Schnelleinstellungen-Kachel</string>
+    <string name="quick_tile_desc">Blitz direkt über die obere Android-Leiste schalten</string>
+    <string name="btn_add_tile">Hinzufügen</string>
+    <string name="toast_add_tile_manual">Zweimal von oben wischen &gt; Bearbeiten &gt; Fußgänger-Signal hinzufügen</string>
+    <string name="toast_tile_added">Kachel zu den Schnelleinstellungen hinzugefügt!</string>
+
+    <string name="auto_start_title">Autostart beim Öffnen</string>
+    <string name="auto_start_desc">Startet den Blitz sofort beim Öffnen der App</string>
+
+    <string name="shake_title">Schütteln zum Schalten</string>
+    <string name="shake_desc">Zweimal kurz schütteln schaltet den Blitz ein oder aus</string>
+    <string name="shake_sensitivity_label">Erforderliche Stärke</string>
+    <string name="shake_light">Leicht</string>
+    <string name="shake_medium">Mittel</string>
+    <string name="shake_strong">Stark</string>
+    <string name="shake_strong_hint">„Stark“ verhindert versehentliches Auslösen in der Tasche</string>
+
+    <string name="section_battery">Akku-Sicherheitsabschaltung</string>
+    <string name="battery_cutoff_desc">Stoppt den Blitz beim gewählten Akkustand (beim Laden ignoriert)</string>
+    <string name="battery_current_level">Aktueller Akku: %1$d %%</string>
+    <string name="battery_current_charging">Aktueller Akku: %1$d %% (lädt)</string>
+    <string name="battery_threshold_label">Abschaltgrenze</string>
+    <string name="error_battery_cutoff">Akku-Schutz: %1$d %% (Grenze %2$d %%).</string>
+
+    <string name="section_volume">Lautstärketasten-Steuerung</string>
+    <string name="volume_switch_label">Lautstärke + / − aktivieren</string>
+    <string name="volume_help_short">Kurz drücken Vol + / −: Frequenz anpassen (±1 Hz)</string>
+    <string name="volume_help_long">Lang drücken Vol + / −: Blitz ein- oder ausschalten</string>
+
+    <string name="section_theme">Erscheinungsbild</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_system">System</string>
+
+    <string name="section_language">Sprache</string>
+    <string name="lang_system">Auto</string>
+
+    <string name="safety_note">Für Sichtbarkeit als Fußgänger: Mach dich bemerkbar, ohne direkt in die Augen von Fahrern zu leuchten.</string>
+    <string name="error_no_flash">Kein LED-Blitz auf diesem Gerät gefunden.</string>
+    <string name="error_flash_busy">Blitz nicht verfügbar (von einer anderen App belegt oder blockiert).</string>
+    <string name="black_screen_hint">Schwarzer Bildschirm (Akkusparmodus)\n\nVol + / −: Frequenz ändern\nLang drücken Vol + / −: Ein / Aus\n\nZum Zurückkehren doppelt tippen</string>
+    <string name="widget_description">Blitz direkt vom Startbildschirm ein-/ausschalten und Frequenz regeln</string>
+    <string name="toast_add_widget_manual">Startbildschirm gedrückt halten &gt; Widgets &gt; Fußgänger-Signal</string>
+
+    <string name="notif_channel_name">Fußgänger-Signal aktiv</string>
+    <string name="notif_channel_desc">Steuerung des Sichtbarkeitsblitzes</string>
+    <string name="notif_title_active">Fußgänger-Signal aktiv • %1$s</string>
+    <string name="notif_text_active">Tippen zum Öffnen oder Stoppen des Blitzes</string>
+</resources>

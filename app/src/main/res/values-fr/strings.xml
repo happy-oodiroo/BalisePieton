@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Balise Piéton</string>
+    <string name="subtitle_app">Flash de visibilité nocturne</string>
+    <string name="status_off">ARRÊTÉ</string>
+    <string name="status_on">ACTIF</string>
+    <string name="btn_turn_on">ALLUMER</string>
+    <string name="btn_turn_off">ARRÊTER</string>
+    <string name="btn_black_screen">Écran noir</string>
+    <string name="btn_widget_short">Widget</string>
+
+    <string name="tab_control">Contrôle</string>
+    <string name="tab_settings">Paramètres</string>
+
+    <string name="section_frequency">Fréquence de clignotement</string>
+    <string name="mode_steady">Fixe</string>
+    <string name="mode_slow">2 Hz</string>
+    <string name="mode_medium">5 Hz</string>
+    <string name="mode_fast">10 Hz</string>
+    <string name="mode_double">Double</string>
+    <string name="mode_sos">SOS</string>
+    <string name="desc_sos">Signal Morse de détresse (··· --- ···)</string>
+    <string name="desc_double">Double flash balise (style vélo / aviation)</string>
+    <string name="desc_steady">Lumière continue sans clignotement</string>
+    <string name="desc_slow">Clignotement lent (balise piéton)</string>
+    <string name="desc_medium">Clignotement moyen (visibilité renforcée)</string>
+    <string name="desc_fast">Clignotement rapide (signalisation forte)</string>
+
+    <string name="section_power">Puissance du flash</string>
+    <string name="power_hardware_max" formatted="false">100 % fixe (ce téléphone ne permet pas aux applis de baisser la LED)</string>
+    <string name="strength_levels_supported">Niveaux LED matériels supportés : 1 à %1$d</string>
+    <string name="strength_fixed_old_android">100 %% fixe (Android %1$s : réglage LED matériel réservé à Android 13+)</string>
+    <string name="strength_fixed_single_level">100 %% fixe (Android %1$s : ce modèle n\'expose qu\'un seul niveau LED aux applis)</string>
+    <string name="section_duty">Durée de l\'éclair (intensité du clignotement)</string>
+    <string name="duty_hint" formatted="false">Court (10 %) = flash sec • Long (90 %) = éclair très marqué</string>
+
+    <string name="section_timer">Minuteur d\'arrêt automatique</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_5m">5 min</string>
+    <string name="timer_10m">10 min</string>
+    <string name="timer_15m">15 min</string>
+    <string name="timer_30m">30 min</string>
+    <string name="timer_60m">60 min</string>
+    <string name="timer_idle_hint">Éteint automatiquement le flash après la durée choisie</string>
+    <string name="timer_running_hint">Arrêt automatique dans %1$s</string>
+    <string name="info_timer_finished">Minuteur terminé : flash arrêté automatiquement.</string>
+
+    <string name="section_quick_access">Accès rapide</string>
+    <string name="quick_tile_title">Tuile Paramètres rapides</string>
+    <string name="quick_tile_desc">Allumer/éteindre depuis le panneau déroulant en haut d\'Android</string>
+    <string name="btn_add_tile">Ajouter</string>
+    <string name="toast_add_tile_manual">Glissez vers le bas deux fois &gt; Modifier (crayon) &gt; ajoutez Balise Piéton</string>
+    <string name="toast_tile_added">Tuile ajoutée aux Paramètres rapides !</string>
+
+    <string name="auto_start_title">Allumage auto au lancement</string>
+    <string name="auto_start_desc">Allume le flash immédiatement à l\'ouverture de l\'application</string>
+
+    <string name="shake_title">Secouer pour allumer / arrêter</string>
+    <string name="shake_desc">Deux secousses rapides allument ou éteignent le flash</string>
+    <string name="shake_sensitivity_label">Force de secousse requise</string>
+    <string name="shake_light">Douce</string>
+    <string name="shake_medium">Moyenne</string>
+    <string name="shake_strong">Forte</string>
+    <string name="shake_strong_hint">« Forte » évite les faux déclenchements dans la poche</string>
+
+    <string name="section_battery">Coupure sécurité batterie</string>
+    <string name="battery_cutoff_desc">Coupe le flash sous le seuil choisi (ignoré si le téléphone charge)</string>
+    <string name="battery_current_level">Batterie actuelle : %1$d %%</string>
+    <string name="battery_current_charging">Batterie actuelle : %1$d %% (en charge)</string>
+    <string name="battery_threshold_label">Seuil de coupure</string>
+    <string name="error_battery_cutoff">Sécurité batterie : %1$d %% (seuil réglé à %2$d %%).</string>
+
+    <string name="section_volume">Contrôle par boutons Volume</string>
+    <string name="volume_switch_label">Activer Volume + / Volume −</string>
+    <string name="volume_help_short">Appui court Vol + / − : ajuster la fréquence (±1 Hz)</string>
+    <string name="volume_help_long">Appui long Vol + / − : allumer ou éteindre le flash</string>
+
+    <string name="section_theme">Apparence</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_system">Système</string>
+
+    <string name="section_language">Langue</string>
+    <string name="lang_system">Auto</string>
+
+    <string name="safety_note">Usage visibilité piéton : signalez votre présence sans viser directement les yeux des conducteurs.</string>
+    <string name="error_no_flash">Aucun flash LED détecté sur cet appareil.</string>
+    <string name="error_flash_busy">Flash indisponible (utilisé par une autre application ou bloqué).</string>
+    <string name="black_screen_hint">Mode écran noir (économie batterie)\n\nVol + / − : régler la fréquence\nAppui long Vol + / − : allumer / arrêter\n\nAppuyez deux fois sur l\'écran pour revenir</string>
+    <string name="widget_description">Allumer, arrêter et régler la fréquence du flash depuis l\'écran d\'accueil</string>
+    <string name="toast_add_widget_manual">Appuyez longuement sur l\'écran d\'accueil &gt; Widgets &gt; Balise Piéton</string>
+
+    <string name="notif_channel_name">Balise Piéton active</string>
+    <string name="notif_channel_desc">Contrôle du flash de visibilité piéton</string>
+    <string name="notif_title_active">Balise Piéton active • %1$s</string>
+    <string name="notif_text_active">Appuyez pour ouvrir ou arrêter le flash</string>
+</resources>

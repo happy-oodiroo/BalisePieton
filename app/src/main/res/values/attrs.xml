@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="appBg" format="color" />
+    <attr name="appSurfaceCard" format="color" />
+    <attr name="appSurfaceBorder" format="color" />
+    <attr name="appSurfaceChip" format="color" />
+    <attr name="appTextPrimary" format="color" />
+    <attr name="appTextSecondary" format="color" />
+    <attr name="appTextMuted" format="color" />
+    <attr name="appPowerOffBg" format="color" />
+    <attr name="appPowerOffStroke" format="color" />
+    <attr name="appPillOffBg" format="color" />
+    <attr name="appAccentStrong" format="color" />
+</resources>

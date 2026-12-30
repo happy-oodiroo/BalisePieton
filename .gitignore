@@ -1,0 +1,17 @@
+# Build outputs and signing keys
+build/
+*.apk
+*.ap_
+*.idsig
+*.dex
+*.class
+*.jks
+*.keystore
+
+# IDE / Gradle / OS files
+.gradle/
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db

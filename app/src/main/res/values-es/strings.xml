@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baliza Peatón</string>
+    <string name="subtitle_app">Flash de visibilidad nocturna</string>
+    <string name="status_off">APAGADO</string>
+    <string name="status_on">ACTIVO</string>
+    <string name="btn_turn_on">ENCENDER</string>
+    <string name="btn_turn_off">DETENER</string>
+    <string name="btn_black_screen">Pantalla negra</string>
+    <string name="btn_widget_short">Widget</string>
+
+    <string name="tab_control">Control</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <string name="section_frequency">Frecuencia de parpadeo</string>
+    <string name="mode_steady">Fijo</string>
+    <string name="mode_slow">2 Hz</string>
+    <string name="mode_medium">5 Hz</string>
+    <string name="mode_fast">10 Hz</string>
+    <string name="mode_double">Doble</string>
+    <string name="mode_sos">SOS</string>
+    <string name="desc_sos">Señal Morse de socorro (··· --- ···)</string>
+    <string name="desc_double">Doble destello baliza (estilo bici / aviación)</string>
+    <string name="desc_steady">Luz continua sin parpadeo</string>
+    <string name="desc_slow">Parpadeo lento (baliza peatón)</string>
+    <string name="desc_medium">Parpadeo medio (visibilidad reforzada)</string>
+    <string name="desc_fast">Parpadeo rápido (señalización intensa)</string>
+
+    <string name="section_power">Potencia del flash</string>
+    <string name="power_hardware_max" formatted="false">100 % fijo (este teléfono no permite regular el LED desde apps)</string>
+    <string name="strength_levels_supported">Niveles LED de hardware compatibles: 1 a %1$d</string>
+    <string name="strength_fixed_old_android">100 %% fijo (Android %1$s: el ajuste del LED requiere Android 13+)</string>
+    <string name="strength_fixed_single_level">100 %% fijo (Android %1$s: este modelo solo expone un nivel de LED)</string>
+    <string name="section_duty">Duración del destello (intensidad)</string>
+    <string name="duty_hint" formatted="false">Corto (10 %) = destello seco • Largo (90 %) = pulso más intenso</string>
+
+    <string name="section_timer">Temporizador de apagado</string>
+    <string name="timer_off">Off</string>
+    <string name="timer_5m">5 min</string>
+    <string name="timer_10m">10 min</string>
+    <string name="timer_15m">15 min</string>
+    <string name="timer_30m">30 min</string>
+    <string name="timer_60m">60 min</string>
+    <string name="timer_idle_hint">Apaga el flash automáticamente tras el tiempo elegido</string>
+    <string name="timer_running_hint">Apagado automático en %1$s</string>
+    <string name="info_timer_finished">Temporizador finalizado: flash detenido automáticamente.</string>
+
+    <string name="section_quick_access">Acceso rápido</string>
+    <string name="quick_tile_title">Botón de Ajustes rápidos</string>
+    <string name="quick_tile_desc">Activa o apaga el flash desde el panel superior de Android</string>
+    <string name="btn_add_tile">Añadir</string>
+    <string name="toast_add_tile_manual">Desliza dos veces desde arriba &gt; Editar &gt; añade Baliza Peatón</string>
+    <string name="toast_tile_added">¡Botón añadido a Ajustes rápidos!</string>
+
+    <string name="auto_start_title">Inicio automático al abrir</string>
+    <string name="auto_start_desc">Enciende el flash al instante al abrir la aplicación</string>
+
+    <string name="shake_title">Agitar para encender / apagar</string>
+    <string name="shake_desc">Dos sacudidas rápidas encienden o apagan el flash</string>
+    <string name="shake_sensitivity_label">Fuerza necesaria</string>
+    <string name="shake_light">Suave</string>
+    <string name="shake_medium">Media</string>
+    <string name="shake_strong">Fuerte</string>
+    <string name="shake_strong_hint">«Fuerte» evita activaciones accidentales en el bolsillo</string>
+
+    <string name="section_battery">Corte por batería baja</string>
+    <string name="battery_cutoff_desc">Detiene el flash al alcanzar el umbral (ignorado si está cargando)</string>
+    <string name="battery_current_level">Batería actual: %1$d %%</string>
+    <string name="battery_current_charging">Batería actual: %1$d %% (cargando)</string>
+    <string name="battery_threshold_label">Umbral de corte</string>
+    <string name="error_battery_cutoff">Corte de seguridad: batería al %1$d %% (límite %2$d %%).</string>
+
+    <string name="section_volume">Control con botones de volumen</string>
+    <string name="volume_switch_label">Activar Volumen + / Volumen −</string>
+    <string name="volume_help_short">Pulsación corta Vol + / −: ajustar frecuencia (±1 Hz)</string>
+    <string name="volume_help_long">Pulsación larga Vol + / −: encender o apagar el flash</string>
+
+    <string name="section_theme">Apariencia</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_system">Sistema</string>
+
+    <string name="section_language">Idioma</string>
+    <string name="lang_system">Auto</string>
+
+    <string name="safety_note">Uso de visibilidad peatonal: señaliza tu presencia sin apuntar directamente a los ojos de los conductores.</string>
+    <string name="error_no_flash">No se detectó ningún flash LED en este dispositivo.</string>
+    <string name="error_flash_busy">Flash no disponible (en uso por otra aplicación o bloqueado).</string>
+    <string name="black_screen_hint">Modo pantalla negra (ahorro de batería)\n\nVol + / −: ajustar frecuencia\nPulsación larga Vol + / −: encender / detener\n\nToca dos veces la pantalla para volver</string>
+    <string name="widget_description">Encender, detener y ajustar la frecuencia del flash desde la pantalla de inicio</string>
+    <string name="toast_add_widget_manual">Mantén pulsada la pantalla de inicio &gt; Widgets &gt; Baliza Peatón</string>
+
+    <string name="notif_channel_name">Baliza Peatón activa</string>
+    <string name="notif_channel_desc">Control del flash de visibilidad peatonal</string>
+    <string name="notif_title_active">Baliza Peatón activa • %1$s</string>
+    <string name="notif_text_active">Toca para abrir o detener el flash</string>
+</resources>

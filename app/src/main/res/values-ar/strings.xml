@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">منارة المشاة</string>
+    <string name="subtitle_app">فلاش للرؤية الليلية</string>
+    <string name="status_off">متوقف</string>
+    <string name="status_on">نشط</string>
+    <string name="btn_turn_on">تشغيل</string>
+    <string name="btn_turn_off">إيقاف</string>
+    <string name="btn_black_screen">شاشة سوداء</string>
+    <string name="btn_widget_short">ودجت</string>
+
+    <string name="tab_control">التحكم</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="section_frequency">تردد الوميض</string>
+    <string name="mode_steady">ثابت</string>
+    <string name="mode_slow">2 Hz</string>
+    <string name="mode_medium">5 Hz</string>
+    <string name="mode_fast">10 Hz</string>
+    <string name="mode_double">مزدوج</string>
+    <string name="mode_sos">SOS</string>
+    <string name="desc_sos">إشارة استغاثة مورس (··· --- ···)</string>
+    <string name="desc_double">وميض مزدوج سريع (نمط دراجة / طيران)</string>
+    <string name="desc_steady">إضاءة مستمرة بدون وميض</string>
+    <string name="desc_slow">وميض بطيء (إشارة للمشاة)</string>
+    <string name="desc_medium">وميض متوسط (رؤية واضحة)</string>
+    <string name="desc_fast">وميض سريع (تنبيه قوي)</string>
+
+    <string name="section_power">قوة الفلاش</string>
+    <string name="power_hardware_max" formatted="false">ثابت 100% (هذا الهاتف لا يتيح للتطبيقات خفض شدة الفلاش)</string>
+    <string name="strength_levels_supported">مستويات الفلاش المدعومة على الجهاز: 1 إلى %1$d</string>
+    <string name="strength_fixed_old_android">ثابت 100%% (أندرويد %1$s: التحكم في شدة LED يتطلب أندرويد 13+)</string>
+    <string name="strength_fixed_single_level">ثابت 100%% (أندرويد %1$s: هذا الجهاز يدعم مستوى واحدًا فقط للتطبيقات)</string>
+    <string name="section_duty">مدة الومضة (شدة الوميض)</string>
+    <string name="duty_hint" formatted="false">قصيرة (10%) = ومضة سريعة • طويلة (90%) = إضاءة أقوى</string>
+
+    <string name="section_timer">مؤقت الإيقاف التلقائي</string>
+    <string name="timer_off">إيقاف</string>
+    <string name="timer_5m">5 د</string>
+    <string name="timer_10m">10 د</string>
+    <string name="timer_15m">15 د</string>
+    <string name="timer_30m">30 د</string>
+    <string name="timer_60m">60 د</string>
+    <string name="timer_idle_hint">يطفئ الفلاش تلقائيًا بعد المدة المختارة</string>
+    <string name="timer_running_hint">سيتوقف تلقائيًا خلال %1$s</string>
+    <string name="info_timer_finished">انتهى المؤقت: تم إيقاف الفلاش تلقائيًا.</string>
+
+    <string name="section_quick_access">الوصول السريع</string>
+    <string name="quick_tile_title">زر الإعدادات السريعة</string>
+    <string name="quick_tile_desc">تشغيل وإيقاف الفلاش من اللوحة العلوية لنظام أندرويد</string>
+    <string name="btn_add_tile">إضافة</string>
+    <string name="toast_add_tile_manual">اسحب من الأعلى مرتين &gt; تعديل &gt; أضف منارة المشاة</string>
+    <string name="toast_tile_added">تمت إضافة الزر إلى الإعدادات السريعة!</string>
+
+    <string name="auto_start_title">تشغيل تلقائي عند الفتح</string>
+    <string name="auto_start_desc">يعمل الفلاش فور فتح التطبيق</string>
+
+    <string name="shake_title">هز الهاتف للتشغيل / الإيقاف</string>
+    <string name="shake_desc">هزتان سريعتان لتشغيل أو إيقاف الفلاش</string>
+    <string name="shake_sensitivity_label">قوة الهز المطلوبة</string>
+    <string name="shake_light">خفيفة</string>
+    <string name="shake_medium">متوسطة</string>
+    <string name="shake_strong">قوية</string>
+    <string name="shake_strong_hint">«قوية» تمنع التشغيل الخاطئ داخل الجيب</string>
+
+    <string name="section_battery">إيقاف الأمان للبطارية</string>
+    <string name="battery_cutoff_desc">إيقاف الفلاش عند الوصول للحد المحدد (يُتجاهل أثناء الشحن)</string>
+    <string name="battery_current_level">البطارية الحالية: %1$d%%</string>
+    <string name="battery_current_charging">البطارية الحالية: %1$d%% (قيد الشحن)</string>
+    <string name="battery_threshold_label">نسبة الإيقاف</string>
+    <string name="error_battery_cutoff">إيقاف لحماية البطارية: %1$d%% (الحد %2$d%%).</string>
+
+    <string name="section_volume">التحكم بأزرار الصوت</string>
+    <string name="volume_switch_label">تفعيل الصوت + / الصوت −</string>
+    <string name="volume_help_short">ضغطة قصيرة صوت + / −: تعديل التردد (±1 Hz)</string>
+    <string name="volume_help_long">ضغطة مطولة صوت + / −: تشغيل أو إيقاف الفلاش</string>
+
+    <string name="section_theme">المظهر</string>
+    <string name="theme_dark">داكن</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_system">النظام</string>
+
+    <string name="section_language">اللغة</string>
+    <string name="lang_system">تلقائي</string>
+
+    <string name="safety_note">لرؤية المشاة: نبّه السائقين إلى وجودك دون توجيه الفلاش مباشرة نحو أعينهم.</string>
+    <string name="error_no_flash">لم يتم العثور على فلاش LED في هذا الجهاز.</string>
+    <string name="error_flash_busy">الفلاش غير متاح (مستخدم من تطبيق آخر أو محظور).</string>
+    <string name="black_screen_hint">وضع الشاشة السوداء (توفير البطارية)\n\nصوت + / −: تعديل التردد\nضغطة مطولة صوت + / −: تشغيل / إيقاف\n\nانقر مرتين على الشاشة للعودة</string>
+    <string name="widget_description">تشغيل وإيقاف وتعديل تردد الفلاش من الشاشة الرئيسية</string>
+    <string name="toast_add_widget_manual">اضغط مطولاً على الشاشة الرئيسية &gt; الأدوات &gt; منارة المشاة</string>
+
+    <string name="notif_channel_name">منارة المشاة نشطة</string>
+    <string name="notif_channel_desc">التحكم في فلاش رؤية المشاة</string>
+    <string name="notif_title_active">منارة المشاة نشطة • %1$s</string>
+    <string name="notif_text_active">اضغط للفتح أو إيقاف الفلاش</string>
+</resources>

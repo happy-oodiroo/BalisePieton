@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="AppTheme.Dark" />
+
+    <style name="AppTheme.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/accent_amber</item>
+        <item name="android:colorPrimary">@color/accent_amber</item>
+        <item name="android:colorPrimaryDark">@color/bg_dark</item>
+        <item name="android:textColorPrimary">@color/text_primary_dark</item>
+        <item name="android:textColorSecondary">@color/text_secondary_dark</item>
+
+        <item name="appBg">@color/bg_dark</item>
+        <item name="appSurfaceCard">@color/surface_card_dark</item>
+        <item name="appSurfaceBorder">@color/surface_border_dark</item>
+        <item name="appSurfaceChip">@color/surface_chip_dark</item>
+        <item name="appTextPrimary">@color/text_primary_dark</item>
+        <item name="appTextSecondary">@color/text_secondary_dark</item>
+        <item name="appTextMuted">@color/text_muted_dark</item>
+        <item name="appPowerOffBg">@color/power_off_bg_dark</item>
+        <item name="appPowerOffStroke">@color/power_off_stroke_dark</item>
+        <item name="appPillOffBg">@color/pill_off_bg_dark</item>
+        <item name="appAccentStrong">@color/accent_amber</item>
+    </style>
+
+    <style name="AppTheme.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@color/bg_light</item>
+        <item name="android:navigationBarColor">@color/bg_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/accent_amber_light_mode</item>
+        <item name="android:colorPrimary">@color/accent_amber_light_mode</item>
+        <item name="android:colorPrimaryDark">@color/bg_light</item>
+        <item name="android:textColorPrimary">@color/text_primary_light</item>
+        <item name="android:textColorSecondary">@color/text_secondary_light</item>
+
+        <item name="appBg">@color/bg_light</item>
+        <item name="appSurfaceCard">@color/surface_card_light</item>
+        <item name="appSurfaceBorder">@color/surface_border_light</item>
+        <item name="appSurfaceChip">@color/surface_chip_light</item>
+        <item name="appTextPrimary">@color/text_primary_light</item>
+        <item name="appTextSecondary">@color/text_secondary_light</item>
+        <item name="appTextMuted">@color/text_muted_light</item>
+        <item name="appPowerOffBg">@color/power_off_bg_light</item>
+        <item name="appPowerOffStroke">@color/power_off_stroke_light</item>
+        <item name="appPillOffBg">@color/pill_off_bg_light</item>
+        <item name="appAccentStrong">@color/accent_amber_light_mode</item>
+    </style>
+</resources>

@@ -1,0 +1,65 @@
+# Balise Piéton (Pedestrian Beacon)
+
+Application Android légère et autonome pour transformer le flash LED de votre smartphone en **balise de visibilité nocturne pour piéton** (Android 7.0+ / API 24 → Android 15 / API 35, sans dépendances externes).
+
+## Fonctionnalités (v1.7)
+
+- **Bouton d'allumage fixe en haut** avec halo lumineux animé et pastille d'état en direct, au-dessus de **2 onglets** (*Contrôle* / *Paramètres*).
+- **Fréquence & modes lumineux :**
+  - Mode **Fixe** ou clignotement réglable de **1 Hz à 15 Hz** (curseur, boutons `−`/`+`, préréglages `Fixe`, `2 Hz`, `5 Hz`, `10 Hz`).
+  - Mode **Double flash** (rythme balise vélo / aviation).
+  - Mode **SOS** en Morse (`··· --- ···`).
+- **Puissance & durée d'éclair :**
+  - Utilise la puissance maximale matérielle de la LED (et réglage par paliers sur Android 13+ si exposé par l'appareil).
+  - Curseur **Durée de l'éclair** (`10 %` à `90 %`) compatible avec tous les téléphones.
+- **Accès rapide :**
+  - **Widget d'écran d'accueil** (`ON/OFF`, statut en direct, boutons `−`/`+` fréquence).
+  - **Tuile Paramètres rapides** Android (*Quick Settings Tile*).
+  - **Secouer pour allumer / arrêter** avec 3 niveaux de force (*Douce*, *Moyenne*, *Forte* anti-poche).
+  - **Allumage automatique** optionnel à l'ouverture de l'app.
+  - **Boutons Volume** : appui court (`±1 Hz`), appui long (`ON/OFF`).
+  - **Mode Écran noir** (économie batterie OLED, double appui pour revenir).
+- **Protection & arrière-plan :**
+  - Service d'arrière-plan avec notification active (bouton *ARRÊTER*).
+  - **Minuteur d'arrêt automatique** (`Off`, `5`, `10`, `15`, `30`, `60 min`) avec compte à rebours en direct (`MM:SS`).
+  - **Coupure sécurité batterie** paramétrable de `5 %` à `50 %` (ignorée en charge).
+- **Thèmes & Multilingue :**
+  - Apparence **Sombre**, **Clair** ou **Système** (synchronisée avec le widget).
+  - **7 langues** : Français, English (repli par défaut), العربية (RTL), Español, Português, Deutsch, Italiano.
+
+## Structure du projet
+
+```text
+app/src/main/
+├── AndroidManifest.xml
+├── java/com/balisepieton/flash/
+│   ├── MainActivity.java          # Interface principale (2 onglets), boutons Volume, animations
+│   ├── StrobeController.java      # Pilotage LED Camera2 (Hz, durée d'éclair, Double flash, SOS)
+│   ├── StrobeService.java         # Service Foreground, minuteur, sécurité batterie, notification
+│   ├── BaliseWidgetProvider.java  # Widget d'écran d'accueil
+│   ├── BaliseTileService.java     # Tuile Paramètres rapides Android
+│   ├── ShakeDetector.java         # Détection de secousses (accéléromètre)
+│   ├── ThemeHelper.java           # Gestion thèmes Sombre / Clair / Système
+│   └── LocaleHelper.java          # Gestion multilingue + RTL
+└── res/
+    ├── drawable/                  # Icônes vectorielles et formes Material
+    ├── layout/                    # activity_main.xml, widget_balise.xml
+    ├── mipmap-*/                  # Icônes de lancement adaptatives et PNG
+    ├── values*/                   # Traductions (EN, FR, AR, ES, PT, DE, IT) et styles
+    └── xml/                       # balise_widget_info.xml
+```
+
+## Compiler l'APK
+
+Prérequis : JDK 11+ et Android SDK (`build-tools` 35.0.0 + `platforms/android-35`).
+
+```bash
+export ANDROID_HOME=/chemin/vers/android-sdk
+./build_apk.sh
+```
+
+Le script génère et signe `BalisePieton.apk` à la racine du projet (un keystore local est généré automatiquement dans `build/balise-release.jks` s'il n'existe pas).
+
+## Note de sécurité
+
+Usage destiné à signaler votre présence en tant que piéton la nuit : évitez de viser directement les yeux des conducteurs.
