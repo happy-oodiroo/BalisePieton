@@ -1,65 +1,67 @@
-# Balise Piéton (Pedestrian Beacon)
+# Pedestrian Beacon (`Balise Piéton`)
 
-Application Android légère et autonome pour transformer le flash LED de votre smartphone en **balise de visibilité nocturne pour piéton** (Android 7.0+ / API 24 → Android 15 / API 35, sans dépendances externes).
+**English** | [Français](README.fr.md) | [العربية](README.ar.md)
 
-## Fonctionnalités (v1.7)
+A lightweight, standalone Android application that turns your smartphone's LED camera flash into a **nighttime pedestrian visibility strobe beacon** (Android 7.0+ / API 24 → Android 15 / API 35, zero external dependencies).
 
-- **Bouton d'allumage fixe en haut** avec halo lumineux animé et pastille d'état en direct, au-dessus de **2 onglets** (*Contrôle* / *Paramètres*).
-- **Fréquence & modes lumineux :**
-  - Mode **Fixe** ou clignotement réglable de **1 Hz à 15 Hz** (curseur, boutons `−`/`+`, préréglages `Fixe`, `2 Hz`, `5 Hz`, `10 Hz`).
-  - Mode **Double flash** (rythme balise vélo / aviation).
-  - Mode **SOS** en Morse (`··· --- ···`).
-- **Puissance & durée d'éclair :**
-  - Utilise la puissance maximale matérielle de la LED (et réglage par paliers sur Android 13+ si exposé par l'appareil).
-  - Curseur **Durée de l'éclair** (`10 %` à `90 %`) compatible avec tous les téléphones.
-- **Accès rapide :**
-  - **Widget d'écran d'accueil** (`ON/OFF`, statut en direct, boutons `−`/`+` fréquence).
-  - **Tuile Paramètres rapides** Android (*Quick Settings Tile*).
-  - **Secouer pour allumer / arrêter** avec 3 niveaux de force (*Douce*, *Moyenne*, *Forte* anti-poche).
-  - **Allumage automatique** optionnel à l'ouverture de l'app.
-  - **Boutons Volume** : appui court (`±1 Hz`), appui long (`ON/OFF`).
-  - **Mode Écran noir** (économie batterie OLED, double appui pour revenir).
-- **Protection & arrière-plan :**
-  - Service d'arrière-plan avec notification active (bouton *ARRÊTER*).
-  - **Minuteur d'arrêt automatique** (`Off`, `5`, `10`, `15`, `30`, `60 min`) avec compte à rebours en direct (`MM:SS`).
-  - **Coupure sécurité batterie** paramétrable de `5 %` à `50 %` (ignorée en charge).
-- **Thèmes & Multilingue :**
-  - Apparence **Sombre**, **Clair** ou **Système** (synchronisée avec le widget).
-  - **7 langues** : Français, English (repli par défaut), العربية (RTL), Español, Português, Deutsch, Italiano.
+## Features (v1.7)
 
-## Structure du projet
+- **Pinned Power Button Header** with animated amber pulse halo and live status pill above **2 clean tabs** (*Control* / *Settings*).
+- **Blink Frequency & Light Modes:**
+  - **Steady** light or adjustable strobe from **1 Hz to 15 Hz** (slider, `−`/`+` step buttons, and presets: `Steady`, `2 Hz`, `5 Hz`, `10 Hz`).
+  - **Double Flash** mode (bicycle / aviation beacon burst rhythm for higher visibility with less LED heat).
+  - **SOS** Morse code distress signal (`··· --- ···`).
+- **Flash Power & Pulse Duration:**
+  - Automatically uses the maximum hardware LED power (with hardware dimming levels on Android 13+ when supported by the device).
+  - **Flash pulse duration** slider (`10%` to `90%`) that works on every Android device (regular strobe and Double Flash).
+- **Quick Access:**
+  - **Home Screen Widget** (`ON/OFF`, live status, and `−`/`+` frequency buttons).
+  - **Android Quick Settings Tile** (*Quick Settings* panel toggle, even from the lock screen).
+  - **Shake to Toggle** with 3 strength levels (*Light*, *Medium*, *Strong* anti-pocket).
+  - Optional **Auto-start on launch**.
+  - **Volume Button Controls**: short press (`±1 Hz`), long press (`ON/OFF`).
+  - **Black Screen Mode** (pure OLED black battery saver; double-tap to exit).
+- **Background Operation & Protection:**
+  - Foreground service with an active notification (including a **STOP** action).
+  - **Operational Auto-stop Timer** (`Off`, `5`, `10`, `15`, `30`, `60 min`) with live countdown (`MM:SS`).
+  - **Configurable Battery Safety Cutoff** (`5%` to `50%`, ignored while charging).
+- **Themes & Multilingual Support:**
+  - **Dark**, **Light**, or **System** appearance (automatically synced with the home screen widget).
+  - **7 Languages**: English (default fallback), Français, العربية (full RTL), Español, Português, Deutsch, Italiano.
+
+## Project Structure
 
 ```text
 app/src/main/
 ├── AndroidManifest.xml
 ├── java/com/balisepieton/flash/
-│   ├── MainActivity.java          # Interface principale (2 onglets), boutons Volume, animations
-│   ├── StrobeController.java      # Pilotage LED Camera2 (Hz, durée d'éclair, Double flash, SOS)
-│   ├── StrobeService.java         # Service Foreground, minuteur, sécurité batterie, notification
-│   ├── BaliseWidgetProvider.java  # Widget d'écran d'accueil
-│   ├── BaliseTileService.java     # Tuile Paramètres rapides Android
-│   ├── ShakeDetector.java         # Détection de secousses (accéléromètre)
-│   ├── ThemeHelper.java           # Gestion thèmes Sombre / Clair / Système
-│   └── LocaleHelper.java          # Gestion multilingue + RTL
+│   ├── MainActivity.java          # 2-tab UI, volume keys, animations, live countdown
+│   ├── StrobeController.java      # Camera2 LED control (Hz, pulse duration, Double Flash, SOS)
+│   ├── StrobeService.java         # Foreground service, auto-stop timer, battery guard, notification
+│   ├── BaliseWidgetProvider.java  # Home screen AppWidget provider
+│   ├── BaliseTileService.java     # Android Quick Settings TileService
+│   ├── ShakeDetector.java         # Accelerometer shake detection (3 sensitivity levels)
+│   ├── ThemeHelper.java           # Dark / Light / System theme helper
+│   └── LocaleHelper.java          # Runtime locale switching + RTL support
 └── res/
-    ├── drawable/                  # Icônes vectorielles et formes Material
+    ├── drawable/                  # Vector icons and styled shapes
     ├── layout/                    # activity_main.xml, widget_balise.xml
-    ├── mipmap-*/                  # Icônes de lancement adaptatives et PNG
-    ├── values*/                   # Traductions (EN, FR, AR, ES, PT, DE, IT) et styles
+    ├── mipmap-*/                  # Adaptive and PNG launcher icons
+    ├── values*/                   # Translations (EN, FR, AR, ES, PT, DE, IT) & themes
     └── xml/                       # balise_widget_info.xml
 ```
 
-## Compiler l'APK
+## Build the APK
 
-Prérequis : JDK 11+ et Android SDK (`build-tools` 35.0.0 + `platforms/android-35`).
+Requirements: JDK 11+ and Android SDK (`build-tools` 35.0.0 + `platforms/android-35`).
 
 ```bash
-export ANDROID_HOME=/chemin/vers/android-sdk
+export ANDROID_HOME=/path/to/android-sdk
 ./build_apk.sh
 ```
 
-Le script génère et signe `BalisePieton.apk` à la racine du projet (un keystore local est généré automatiquement dans `build/balise-release.jks` s'il n'existe pas).
+The script compiles, aligns, signs, and verifies `BalisePieton.apk` at the project root (a local keystore is generated automatically in `build/balise-release.jks` if absent).
 
-## Note de sécurité
+## Safety Note
 
-Usage destiné à signaler votre présence en tant que piéton la nuit : évitez de viser directement les yeux des conducteurs.
+Intended for pedestrian nighttime visibility: signal your presence to drivers without aiming the flash directly into their eyes.
