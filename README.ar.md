@@ -72,6 +72,13 @@ export ANDROID_HOME=/path/to/android-sdk
 
 يقوم السكربت ببناء ومحاذاة وتوقيع والتحقق من ملف `BalisePieton.apk` في جذر المشروع (يتم إنشاء مفتاح توقيع محلي تلقائيًا في `build/balise-release.jks` إن لم يكن موجودًا).
 
+## CI/CD والإصدارات التلقائية
+
+يستخدم هذا المستودع GitHub Actions للتحقق المستمر ونشر ملفات APK تلقائيًا:
+
+- **طلبات الدمج (`main` / `release`) والدفع إلى `main`** (`.github/workflows/ci-verify.yml`): يتحقق من ملفات XML وتطابق اللغات السبع (`./scripts/verify_project.sh`)، ويبني ملف APK تجريبيًا قابلًا للتنزيل كـ *Artifact*.
+- **دمج طلب سحب (أو الدفع) إلى الفرع `release`** (`.github/workflows/release.yml`): يبني ويوقّع ملف APK الإنتاجي باستخدام أسرار GitHub (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`)، ويحدد الإصدار التالي تلقائيًا من `AndroidManifest.xml` (مع زيادة تلقائية `v1.7` → `v1.7.1` → `v1.7.2` إذا كان الوسم موجودًا مسبقًا) وينشر **GitHub Release** مرفقًا بـ `BalisePieton-v<version>.apk` و`SHA256SUMS.txt`.
+
 ## ملاحظة سلامة
 
 التطبيق مخصص لتنبيه السائقين إلى وجودك كأحد المشاة ليلاً: تجنّب توجيه الفلاش مباشرة نحو أعين السائقين.

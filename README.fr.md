@@ -62,6 +62,13 @@ export ANDROID_HOME=/chemin/vers/android-sdk
 
 Le script compile, aligne, signe et vérifie `BalisePieton.apk` à la racine du projet (un keystore local est généré automatiquement dans `build/balise-release.jks` s'il n'existe pas).
 
+## CI/CD & Releases automatiques
+
+Ce dépôt utilise GitHub Actions pour la vérification continue et la publication automatique des APK :
+
+- **Pull Requests (`main` / `release`) & pushs sur `main`** (`.github/workflows/ci-verify.yml`) : vérifie les ressources XML et la parité des 7 traductions (`./scripts/verify_project.sh`), compile un APK d'aperçu et le téléverse en *Artifact* téléchargeable.
+- **Merge d'une PR (ou push) sur la branche `release`** (`.github/workflows/release.yml`) : compile et signe l'APK de production via les GitHub Secrets (`ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`), calcule le prochain tag depuis `AndroidManifest.xml` (auto-incrément `v1.7` → `v1.7.1` → `v1.7.2` si le tag existe déjà) et publie automatiquement la **GitHub Release** avec `BalisePieton-v<version>.apk` et `SHA256SUMS.txt`.
+
 ## Note de sécurité
 
 Usage destiné à signaler votre présence en tant que piéton la nuit : évitez de viser directement les yeux des conducteurs.

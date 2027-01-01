@@ -1,5 +1,6 @@
 # Build outputs and signing keys
 build/
+dist/
 *.apk
 *.ap_
 *.idsig
